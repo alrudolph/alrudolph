@@ -1,3 +1,3 @@
-<a href="https://github.com/alrudolph/alrudolph">
-  hi
-</a>
+# Alex Rudolph
+
+Check out [my website](https://alexrudolph.dev)!
